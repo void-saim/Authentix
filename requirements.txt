@@ -1,0 +1,9 @@
+PySide6
+Pillow
+pyzbar
+tldextract
+platformdirs
+scikit-learn
+joblib
+requests
+numpy
