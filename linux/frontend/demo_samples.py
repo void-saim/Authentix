@@ -1,4 +1,4 @@
-"""Exhibition demo samples for the "Load Demo Sample" menu (no Qt, no disk writes).
+"""Demo samples for the "Load Demo Sample" menu (no Qt, no disk writes).
 
 Text samples are plain strings. Image samples are bytes built in memory with
 Pillow. QR images use the optional dev dependency ``qrcode``; when it is

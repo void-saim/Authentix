@@ -1,27 +1,4 @@
-# Secrets: API keys live only in .env, never in git
+# Each version folder has its own .gitignore. These are a safety net.
 .env
-.env.*
-!.env.example
-
-# Python environment and caches
 .venv/
-venv/
 __pycache__/
-*.py[cod]
-.pytest_cache/
-.hypothesis/
-.coverage
-htmlcov/
-
-# Personal data written while using the app
-backend/data/user_trust_marks.json
-backend/data/*.tmp
-backend/data/*.bad-*
-backend/models/*.tmp
-*.db
-*.log
-
-# Editor and OS files
-.vscode/
-.idea/
-.DS_Store
