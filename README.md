@@ -4,7 +4,7 @@
 
 ![Authentix icon](assets/icons/authentix.png)
 
-Authentix was built for a cybersecurity student exhibition, with a focus on scams common in Pakistan (fake JazzCash, Easypaisa, BISP and NADRA messages). It gives each input a risk score from 0 to 100 (Safe, Suspicious or Dangerous) and explains every point it adds. Scores are estimates, never proof.
+Authentix was built to check and analyze on scams common in Pakistan (fake JazzCash, Easypaisa, BISP and NADRA messages). It gives each input a risk score from 0 to 100 (Safe, Suspicious or Dangerous) and explains every point it adds. Scores are estimates, never proof.
 
 ## Features
 
